@@ -1,209 +1,113 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#ffffff" />
-  <title>OwnerBe — Content NFT</title>
-  <link rel="stylesheet" href="./styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=414, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>OwnerBe — NFT Post</title>
+<link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <main class="app">
-    <header class="topbar">
-      <a class="brand" href="./index.html" aria-label="OwnerBe home">
-        <span class="brand-mark">OB</span>
-        <span>ownerbe</span>
-      </a>
-      <button class="icon-button" type="button" aria-label="Share">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M8.5 12.5 15.5 8M8.5 11.5l7 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-          <circle cx="6" cy="12" r="2.3" stroke="currentColor" stroke-width="1.8"/>
-          <circle cx="18" cy="7" r="2.3" stroke="currentColor" stroke-width="1.8"/>
-          <circle cx="18" cy="17" r="2.3" stroke="currentColor" stroke-width="1.8"/>
-        </svg>
-      </button>
-    </header>
-
-    <section class="page">
-      <div class="creator-row">
-        <div class="avatar" aria-hidden="true">
-          <svg viewBox="0 0 42 42" width="42" height="42">
-            <defs>
-              <linearGradient id="avatarBg" x1="4" y1="4" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#A78BFA"/>
-                <stop offset="1" stop-color="#6D4AFF"/>
-              </linearGradient>
-            </defs>
-            <circle cx="21" cy="21" r="21" fill="url(#avatarBg)"/>
-            <circle cx="21" cy="16" r="7" fill="#FFE3C8"/>
-            <path d="M10 37c1.2-7.2 5-10.8 11-10.8S30.8 29.8 32 37" fill="#17191D"/>
-            <path d="M14.7 15.7c.5-5.2 3.2-8 7.5-8 4.1 0 6.5 3 6.3 7.5-2.8-1.2-5.4-3.2-7-5.6-1.2 2.6-3.3 4.7-6.8 6.1Z" fill="#2B1A15"/>
-          </svg>
-        </div>
-        <div class="creator-meta">
-          <div class="creator-name">
-            <span>atlas.note</span>
-            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8" r="7" fill="#6D4AFF"/>
-              <path d="m4.7 8.1 2 2 4.5-4.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <div class="creator-sub">Culture researcher · 18.2K followers</div>
-        </div>
-        <button class="more-button" type="button" aria-label="More options">
-          <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>
-          </svg>
-        </button>
-      </div>
-
-      <div class="hero-art" role="img" aria-label="Editorial illustration of a green parrot surrounded by comic panels">
-        <svg viewBox="0 0 700 546" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-          <defs>
-            <linearGradient id="heroBg" x1="48" y1="38" x2="650" y2="510" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#F3EFFF"/>
-              <stop offset="1" stop-color="#D9D1FF"/>
-            </linearGradient>
-            <linearGradient id="birdBody" x1="260" y1="188" x2="447" y2="414" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#7BE28F"/>
-              <stop offset="1" stop-color="#1F9F61"/>
-            </linearGradient>
-            <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#403778" flood-opacity=".22"/>
-            </filter>
-          </defs>
-          <rect width="700" height="546" fill="url(#heroBg)"/>
-          <circle cx="92" cy="78" r="42" fill="#fff" opacity=".72"/>
-          <circle cx="620" cy="432" r="78" fill="#B9ACFF" opacity=".36"/>
-
-          <g transform="rotate(-8 138 256)">
-            <rect x="36" y="153" width="203" height="223" rx="22" fill="#fff" filter="url(#softShadow)"/>
-            <rect x="55" y="174" width="165" height="98" rx="14" fill="#202228"/>
-            <path d="M77 244c24-38 62-54 119-48-27 8-50 23-67 45-20 1-37 2-52 3Z" fill="#FFCC4D"/>
-            <rect x="58" y="292" width="122" height="11" rx="5.5" fill="#202228" opacity=".85"/>
-            <rect x="58" y="314" width="150" height="8" rx="4" fill="#B9BEC6"/>
-            <rect x="58" y="331" width="128" height="8" rx="4" fill="#D5D8DD"/>
-            <rect x="58" y="348" width="90" height="8" rx="4" fill="#D5D8DD"/>
-          </g>
-
-          <g transform="rotate(7 575 232)">
-            <rect x="482" y="112" width="176" height="214" rx="22" fill="#fff" filter="url(#softShadow)"/>
-            <rect x="501" y="132" width="138" height="74" rx="14" fill="#6D4AFF"/>
-            <path d="M521 191 560 150l21 23 19-14 21 32Z" fill="#D9D1FF"/>
-            <rect x="502" y="227" width="105" height="10" rx="5" fill="#202228" opacity=".88"/>
-            <rect x="502" y="248" width="133" height="8" rx="4" fill="#C6CAD0"/>
-            <rect x="502" y="265" width="118" height="8" rx="4" fill="#D5D8DD"/>
-            <rect x="502" y="282" width="72" height="8" rx="4" fill="#D5D8DD"/>
-          </g>
-
-          <g filter="url(#softShadow)">
-            <path d="M240 407c37-35 82-48 135-39 32 6 65 23 99 53-43 23-82 34-118 33-45-1-84-17-116-47Z" fill="#155B43"/>
-            <ellipse cx="351" cy="294" rx="118" ry="139" fill="url(#birdBody)"/>
-            <ellipse cx="382" cy="237" rx="72" ry="69" fill="#73DC88"/>
-            <path d="M404 248c35-2 65 8 89 31-25 9-51 11-77 5-13-3-23-15-24-24 0-6 4-10 12-12Z" fill="#F6B73C"/>
-            <path d="M473 277c16 3 28 11 36 23-18 2-33-1-45-9Z" fill="#D77E20"/>
-            <circle cx="397" cy="214" r="19" fill="#fff"/>
-            <circle cx="401" cy="214" r="8" fill="#14171A"/>
-            <circle cx="404" cy="210" r="2.5" fill="#fff"/>
-            <path d="M287 265c-31 26-49 60-55 102 25-15 46-39 63-72Z" fill="#0E8C59"/>
-            <path d="M319 381c-10 48-7 85 9 111l26-74Z" fill="#138B59"/>
-            <path d="M366 390c3 47 14 78 35 95l4-75Z" fill="#0D714A"/>
-            <path d="M292 315c37 17 74 17 111 0" stroke="#A2F0A8" stroke-width="11" stroke-linecap="round" opacity=".42"/>
-            <path d="M287 349c41 19 82 19 123 0" stroke="#A2F0A8" stroke-width="10" stroke-linecap="round" opacity=".34"/>
-          </g>
-
-          <g>
-            <rect x="250" y="47" width="202" height="58" rx="29" fill="#fff" opacity=".95"/>
-            <circle cx="282" cy="76" r="16" fill="#17191D"/>
-            <path d="m276 76 4 4 8-9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <text x="307" y="82" fill="#17191D" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Prediction found</text>
-          </g>
-
-          <g opacity=".75">
-            <path d="M170 88h52" stroke="#6D4AFF" stroke-width="8" stroke-linecap="round"/>
-            <path d="M190 68v40" stroke="#6D4AFF" stroke-width="8" stroke-linecap="round"/>
-            <circle cx="543" cy="397" r="7" fill="#fff"/>
-            <circle cx="566" cy="377" r="4" fill="#fff"/>
-            <circle cx="588" cy="407" r="5" fill="#fff"/>
-          </g>
-        </svg>
-      </div>
-
-      <div class="content-block">
-        <div class="eyebrow">
-          <span class="category">HOT THEORY</span>
-          <span class="post-time">2 hours ago</span>
-        </div>
-        <h1 class="post-title">A parrot may have predicted the final villain of One Piece</h1>
-        <p class="post-copy">
-          A forgotten fan post from 2016 is suddenly getting attention again. The strange part is how closely its clues match the story today. <span class="more-text">... More</span>
-        </p>
-
-        <div class="stats-row" aria-label="Content information">
-          <div class="stat-card">
-            <div class="stat-label">Ownership</div>
-            <div class="stat-value">100% content rights</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-label">Performance</div>
-            <div class="stat-value">24.8K views</div>
-          </div>
-        </div>
-
-        <div class="price-panel">
-          <div class="price-header">
-            <span class="price-label">Current price</span>
-            <span class="status-pill"><span class="status-dot"></span>Available</span>
-          </div>
-          <div class="price-row">
-            <strong class="price-number">50</strong>
-            <span class="token-pill"><span class="token-icon">₮</span>USDT</span>
-          </div>
-          <p class="price-note">One content NFT · Full ownership transfer</p>
-        </div>
-      </div>
-    </section>
-
-    <div class="sticky-cta">
-      <a class="primary-button" href="./checkout.html">
-        Buy content NFT
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
+<main class="screen" aria-label="NFT Post portfolio prototype">
+  <div class="statusbar">
+    <span class="time">9:41</span>
+    <div class="status-icons" aria-hidden="true">
+      <svg class="cellular" viewBox="0 0 20 14"><rect x="1" y="9" width="3" height="4" rx="1"/><rect x="6" y="6" width="3" height="7" rx="1"/><rect x="11" y="3" width="3" height="10" rx="1"/><rect x="16" y="0" width="3" height="13" rx="1"/></svg>
+      <svg class="wifi" viewBox="0 0 18 14"><path d="M1 4.5C5.5.5 12.5.5 17 4.5M4 8c3-2.6 7-2.6 10 0M7.2 11.2c1-1 2.6-1 3.6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="13" r="1"/></svg>
+      <svg class="battery" viewBox="0 0 28 14"><rect x="1" y="1" width="23" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3.5" y="3.5" width="18" height="7" rx="1.5"/><rect x="25" y="4.5" width="2" height="5" rx="1"/></svg>
     </div>
+  </div>
 
-    <nav class="bottom-nav" aria-label="Primary navigation">
-      <a class="nav-item active" href="./index.html">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="m4 10.5 8-6.5 8 6.5V20H4v-9.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-          <path d="M9.5 20v-5.5h5V20" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-        </svg>
-        <span>Home</span>
-      </a>
-      <a class="nav-item" href="#">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/>
-          <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-        </svg>
-        <span>Explore</span>
-      </a>
-      <a class="nav-item" href="#">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="4" y="6" width="16" height="13" rx="3" stroke="currentColor" stroke-width="1.8"/>
-          <path d="M16 10h4v5h-4a2.5 2.5 0 0 1 0-5Z" stroke="currentColor" stroke-width="1.8"/>
-          <circle cx="16" cy="12.5" r=".9" fill="currentColor"/>
-        </svg>
-        <span>Wallet</span>
-      </a>
-      <a class="nav-item" href="#">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8"/>
-          <path d="M5.5 20c.6-4 2.8-6 6.5-6s5.9 2 6.5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-        </svg>
-        <span>Profile</span>
-      </a>
-    </nav>
-  </main>
+  <header class="header">
+    <span class="back" aria-hidden="true">‹</span>
+    <h1>NFT Post</h1>
+    <span class="menu" aria-hidden="true">•••</span>
+  </header>
+
+  <img class="hero" src="./hero.svg" alt="Colorful NFT ape artwork">
+
+  <section class="ownership">
+    <span class="transfer-pill"><span class="check">✓</span>Transferred</span>
+    <span class="owner">Owned by 0x8a...3f2e</span>
+  </section>
+
+  <h2 class="headline">This is Headline,<br>Hello world.</h2>
+
+  <section class="social-row">
+    <div class="writer">
+      <span class="avatar"><img src="./hero.svg" alt=""></span>
+      <span class="writer-name">WRITER</span>
+      <span class="verified">✓</span>
+    </div>
+    <span class="divider"></span>
+    <div class="metric heart">
+      <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.6 0L12 5.8l-1.2-1.2a5.4 5.4 0 1 0-7.6 7.6L12 21l8.8-8.8a5.4 5.4 0 0 0 0-7.6Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+      <span>78</span>
+    </div>
+    <span class="divider"></span>
+    <div class="metric comment">
+      <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="8" y="9" width="8" height="6" rx="1" fill="currentColor"/></svg>
+      <span>128</span>
+    </div>
+    <span class="divider"></span>
+    <div class="metric views">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="5" fill="currentColor"/></svg>
+      <span>1M</span>
+    </div>
+  </section>
+
+  <section class="card card-one">
+    <div class="card-item revenue">
+      <div class="revenue-icon" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div>
+        <span class="label white">Ad Revenue (Today)</span>
+        <strong>12.45 USDT</strong>
+      </div>
+    </div>
+    <span class="card-divider"></span>
+    <div class="card-item">
+      <span class="label">Edition</span>
+      <strong class="white-value">1 of 10</strong>
+    </div>
+    <span class="card-divider"></span>
+    <div class="card-item minted">
+      <span class="label">Minted</span>
+      <strong class="white-value date">May 18, 2025</strong>
+    </div>
+  </section>
+
+  <section class="card card-two">
+    <div class="card-item block">
+      <span class="label">Blockchain</span>
+      <strong class="white-value ethereum">Ethereum <span class="eth">◆</span></strong>
+    </div>
+    <span class="card-divider"></span>
+    <div class="card-item royalty">
+      <span class="label">Creator Royalty</span>
+      <strong class="white-value">10%</strong>
+    </div>
+  </section>
+
+  <div class="offer">Make an Offer</div>
+
+  <nav class="bottom-nav" aria-label="Bottom navigation">
+    <div class="nav-item">
+      <svg viewBox="0 0 24 24"><path d="M4.5 10.5 12 4l7.5 6.5V20h-5v-6h-5v6h-5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span>Home</span>
+    </div>
+    <div class="nav-item">
+      <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15 15 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Explore</span>
+    </div>
+    <div class="nav-item create">
+      <svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Create</span>
+    </div>
+    <div class="nav-item">
+      <svg viewBox="0 0 24 24"><path d="m12 3 7 9-7 9-7-9Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Activity</span>
+    </div>
+    <div class="nav-item active">
+      <span class="profile-dot"></span><span>Profile</span>
+    </div>
+    <span class="home-indicator"></span>
+  </nav>
+</main>
 </body>
 </html>
